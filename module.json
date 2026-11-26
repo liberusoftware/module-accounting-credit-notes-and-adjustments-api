@@ -3,7 +3,7 @@
   "name": "accounting-credit-notes-and-adjustments-api",
   "display_name": "Accounting Credit Notes and Adjustments API",
   "description": "HTTP API for credit notes and allocations.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "presentation",
   "provider": "Liberu\\Accounting\\CreditNotesAndAdjustmentsApi\\CreditNotesAndAdjustmentsApiServiceProvider",
   "requires": {
